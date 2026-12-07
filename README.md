@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 3 problems · 1 labs · 0 math · 0 intuition
+**5** solved · 3 problems · 1 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Tinygrad: Build a Complete Training Loop](https://www.deep-ml.com/labs/34) | easy | 2026-12-02 | [solution](labs/0034-tinygrad-build-a-complete-training-loop) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-07 | [solution](math/0010-matrix-multiplication) |
 
 ---
 
